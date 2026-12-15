@@ -138,6 +138,7 @@ th, td { text-align: left; padding: 8px 5px; border-bottom: 1px solid #c9dbed; }
 .contact-details strong { color: white; }
 .light-button { background: #fff; color: var(--blue); }
 .light-button:hover { background: #e5f2ff; }
+.contact-listing { color: #d8e8fa; font-size: .89rem; font-weight: 650; text-underline-offset: 4px; }
 .enquiry { padding: clamp(15px, 2.5vw, 26px); background: #fff; color: var(--ink); border-radius: 9px; }
 .enquiry p { font-size: .88rem; color: var(--copy); margin-top: 5px; }
 .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; }
